@@ -7,7 +7,6 @@ export const AuthProvider = ({ children }) => {
   const [token, setToken] = useState(null);
   const [usuario, setUsuario] = useState(null);
 
-  // Función para login
   const login = async (email, password) => {
     try {
       const res = await fetch("http://localhost:4000/api/auth/login", {

@@ -1,5 +1,6 @@
 import './globals.css';
 import { AuthProvider } from '../context/AuthContext';
+import Navbar from "@/components/Navbar";
 
 export const metadata = {
   title: 'Panadería App',
@@ -11,7 +12,10 @@ export default function RootLayout({ children }) {
     <html lang="es">
       <body>
         <AuthProvider>
-          {children}
+          <Navbar />
+          <main className="pt-16 px-4">
+            {children}
+          </main>
         </AuthProvider>
       </body>
     </html>
